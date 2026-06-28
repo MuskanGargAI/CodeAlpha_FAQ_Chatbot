@@ -1,0 +1,1549 @@
+[
+  {
+    "question": "What is Artificial Intelligence?",
+    "answer": "Artificial Intelligence is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Artificial Intelligence?",
+    "answer": "Key advantages of Artificial Intelligence include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Artificial Intelligence?",
+    "answer": "Artificial Intelligence may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Artificial Intelligence?",
+    "answer": "Artificial Intelligence should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Machine Learning?",
+    "answer": "Machine Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Machine Learning?",
+    "answer": "Key advantages of Machine Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Machine Learning?",
+    "answer": "Machine Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Machine Learning?",
+    "answer": "Machine Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Deep Learning?",
+    "answer": "Deep Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Deep Learning?",
+    "answer": "Key advantages of Deep Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Deep Learning?",
+    "answer": "Deep Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Deep Learning?",
+    "answer": "Deep Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Supervised Learning?",
+    "answer": "Supervised Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Supervised Learning?",
+    "answer": "Key advantages of Supervised Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Supervised Learning?",
+    "answer": "Supervised Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Supervised Learning?",
+    "answer": "Supervised Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Unsupervised Learning?",
+    "answer": "Unsupervised Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Unsupervised Learning?",
+    "answer": "Key advantages of Unsupervised Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Unsupervised Learning?",
+    "answer": "Unsupervised Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Unsupervised Learning?",
+    "answer": "Unsupervised Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Reinforcement Learning?",
+    "answer": "Reinforcement Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Reinforcement Learning?",
+    "answer": "Key advantages of Reinforcement Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Reinforcement Learning?",
+    "answer": "Reinforcement Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Reinforcement Learning?",
+    "answer": "Reinforcement Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Linear Regression?",
+    "answer": "Linear Regression is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Linear Regression?",
+    "answer": "Key advantages of Linear Regression include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Linear Regression?",
+    "answer": "Linear Regression may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Linear Regression?",
+    "answer": "Linear Regression should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Logistic Regression?",
+    "answer": "Logistic Regression is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Logistic Regression?",
+    "answer": "Key advantages of Logistic Regression include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Logistic Regression?",
+    "answer": "Logistic Regression may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Logistic Regression?",
+    "answer": "Logistic Regression should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Decision Trees?",
+    "answer": "Decision Trees is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Decision Trees?",
+    "answer": "Key advantages of Decision Trees include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Decision Trees?",
+    "answer": "Decision Trees may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Decision Trees?",
+    "answer": "Decision Trees should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Random Forest?",
+    "answer": "Random Forest is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Random Forest?",
+    "answer": "Key advantages of Random Forest include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Random Forest?",
+    "answer": "Random Forest may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Random Forest?",
+    "answer": "Random Forest should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is XGBoost?",
+    "answer": "XGBoost is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of XGBoost?",
+    "answer": "Key advantages of XGBoost include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of XGBoost?",
+    "answer": "XGBoost may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use XGBoost?",
+    "answer": "XGBoost should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is LightGBM?",
+    "answer": "LightGBM is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of LightGBM?",
+    "answer": "Key advantages of LightGBM include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of LightGBM?",
+    "answer": "LightGBM may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use LightGBM?",
+    "answer": "LightGBM should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is CatBoost?",
+    "answer": "CatBoost is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of CatBoost?",
+    "answer": "Key advantages of CatBoost include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of CatBoost?",
+    "answer": "CatBoost may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use CatBoost?",
+    "answer": "CatBoost should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Support Vector Machine?",
+    "answer": "Support Vector Machine is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Support Vector Machine?",
+    "answer": "Key advantages of Support Vector Machine include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Support Vector Machine?",
+    "answer": "Support Vector Machine may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Support Vector Machine?",
+    "answer": "Support Vector Machine should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is K Nearest Neighbors?",
+    "answer": "K Nearest Neighbors is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of K Nearest Neighbors?",
+    "answer": "Key advantages of K Nearest Neighbors include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of K Nearest Neighbors?",
+    "answer": "K Nearest Neighbors may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use K Nearest Neighbors?",
+    "answer": "K Nearest Neighbors should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Naive Bayes?",
+    "answer": "Naive Bayes is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Naive Bayes?",
+    "answer": "Key advantages of Naive Bayes include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Naive Bayes?",
+    "answer": "Naive Bayes may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Naive Bayes?",
+    "answer": "Naive Bayes should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Clustering?",
+    "answer": "Clustering is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Clustering?",
+    "answer": "Key advantages of Clustering include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Clustering?",
+    "answer": "Clustering may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Clustering?",
+    "answer": "Clustering should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is K Means?",
+    "answer": "K Means is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of K Means?",
+    "answer": "Key advantages of K Means include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of K Means?",
+    "answer": "K Means may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use K Means?",
+    "answer": "K Means should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is DBSCAN?",
+    "answer": "DBSCAN is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of DBSCAN?",
+    "answer": "Key advantages of DBSCAN include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of DBSCAN?",
+    "answer": "DBSCAN may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use DBSCAN?",
+    "answer": "DBSCAN should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Hierarchical Clustering?",
+    "answer": "Hierarchical Clustering is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Hierarchical Clustering?",
+    "answer": "Key advantages of Hierarchical Clustering include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Hierarchical Clustering?",
+    "answer": "Hierarchical Clustering may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Hierarchical Clustering?",
+    "answer": "Hierarchical Clustering should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is PCA?",
+    "answer": "PCA is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of PCA?",
+    "answer": "Key advantages of PCA include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of PCA?",
+    "answer": "PCA may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use PCA?",
+    "answer": "PCA should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Feature Engineering?",
+    "answer": "Feature Engineering is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Feature Engineering?",
+    "answer": "Key advantages of Feature Engineering include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Feature Engineering?",
+    "answer": "Feature Engineering may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Feature Engineering?",
+    "answer": "Feature Engineering should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Feature Selection?",
+    "answer": "Feature Selection is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Feature Selection?",
+    "answer": "Key advantages of Feature Selection include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Feature Selection?",
+    "answer": "Feature Selection may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Feature Selection?",
+    "answer": "Feature Selection should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Data Cleaning?",
+    "answer": "Data Cleaning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Data Cleaning?",
+    "answer": "Key advantages of Data Cleaning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Data Cleaning?",
+    "answer": "Data Cleaning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Data Cleaning?",
+    "answer": "Data Cleaning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Artificial Intelligence?",
+    "answer": "Artificial Intelligence is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Artificial Intelligence?",
+    "answer": "Key advantages of Artificial Intelligence include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Artificial Intelligence?",
+    "answer": "Artificial Intelligence may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Artificial Intelligence?",
+    "answer": "Artificial Intelligence should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Machine Learning?",
+    "answer": "Machine Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Machine Learning?",
+    "answer": "Key advantages of Machine Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Machine Learning?",
+    "answer": "Machine Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Machine Learning?",
+    "answer": "Machine Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Deep Learning?",
+    "answer": "Deep Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Deep Learning?",
+    "answer": "Key advantages of Deep Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Deep Learning?",
+    "answer": "Deep Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Deep Learning?",
+    "answer": "Deep Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Supervised Learning?",
+    "answer": "Supervised Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Supervised Learning?",
+    "answer": "Key advantages of Supervised Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Supervised Learning?",
+    "answer": "Supervised Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Supervised Learning?",
+    "answer": "Supervised Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Unsupervised Learning?",
+    "answer": "Unsupervised Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Unsupervised Learning?",
+    "answer": "Key advantages of Unsupervised Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Unsupervised Learning?",
+    "answer": "Unsupervised Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Unsupervised Learning?",
+    "answer": "Unsupervised Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Reinforcement Learning?",
+    "answer": "Reinforcement Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Reinforcement Learning?",
+    "answer": "Key advantages of Reinforcement Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Reinforcement Learning?",
+    "answer": "Reinforcement Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Reinforcement Learning?",
+    "answer": "Reinforcement Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Linear Regression?",
+    "answer": "Linear Regression is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Linear Regression?",
+    "answer": "Key advantages of Linear Regression include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Linear Regression?",
+    "answer": "Linear Regression may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Linear Regression?",
+    "answer": "Linear Regression should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Logistic Regression?",
+    "answer": "Logistic Regression is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Logistic Regression?",
+    "answer": "Key advantages of Logistic Regression include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Logistic Regression?",
+    "answer": "Logistic Regression may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Logistic Regression?",
+    "answer": "Logistic Regression should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Decision Trees?",
+    "answer": "Decision Trees is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Decision Trees?",
+    "answer": "Key advantages of Decision Trees include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Decision Trees?",
+    "answer": "Decision Trees may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Decision Trees?",
+    "answer": "Decision Trees should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Random Forest?",
+    "answer": "Random Forest is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Random Forest?",
+    "answer": "Key advantages of Random Forest include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Random Forest?",
+    "answer": "Random Forest may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Random Forest?",
+    "answer": "Random Forest should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is XGBoost?",
+    "answer": "XGBoost is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of XGBoost?",
+    "answer": "Key advantages of XGBoost include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of XGBoost?",
+    "answer": "XGBoost may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use XGBoost?",
+    "answer": "XGBoost should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is LightGBM?",
+    "answer": "LightGBM is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of LightGBM?",
+    "answer": "Key advantages of LightGBM include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of LightGBM?",
+    "answer": "LightGBM may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use LightGBM?",
+    "answer": "LightGBM should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is CatBoost?",
+    "answer": "CatBoost is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of CatBoost?",
+    "answer": "Key advantages of CatBoost include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of CatBoost?",
+    "answer": "CatBoost may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use CatBoost?",
+    "answer": "CatBoost should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Support Vector Machine?",
+    "answer": "Support Vector Machine is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Support Vector Machine?",
+    "answer": "Key advantages of Support Vector Machine include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Support Vector Machine?",
+    "answer": "Support Vector Machine may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Support Vector Machine?",
+    "answer": "Support Vector Machine should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is K Nearest Neighbors?",
+    "answer": "K Nearest Neighbors is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of K Nearest Neighbors?",
+    "answer": "Key advantages of K Nearest Neighbors include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of K Nearest Neighbors?",
+    "answer": "K Nearest Neighbors may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use K Nearest Neighbors?",
+    "answer": "K Nearest Neighbors should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Naive Bayes?",
+    "answer": "Naive Bayes is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Naive Bayes?",
+    "answer": "Key advantages of Naive Bayes include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Naive Bayes?",
+    "answer": "Naive Bayes may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Naive Bayes?",
+    "answer": "Naive Bayes should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Clustering?",
+    "answer": "Clustering is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Clustering?",
+    "answer": "Key advantages of Clustering include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Clustering?",
+    "answer": "Clustering may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Clustering?",
+    "answer": "Clustering should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is K Means?",
+    "answer": "K Means is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of K Means?",
+    "answer": "Key advantages of K Means include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of K Means?",
+    "answer": "K Means may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use K Means?",
+    "answer": "K Means should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is DBSCAN?",
+    "answer": "DBSCAN is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of DBSCAN?",
+    "answer": "Key advantages of DBSCAN include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of DBSCAN?",
+    "answer": "DBSCAN may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use DBSCAN?",
+    "answer": "DBSCAN should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Hierarchical Clustering?",
+    "answer": "Hierarchical Clustering is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Hierarchical Clustering?",
+    "answer": "Key advantages of Hierarchical Clustering include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Hierarchical Clustering?",
+    "answer": "Hierarchical Clustering may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Hierarchical Clustering?",
+    "answer": "Hierarchical Clustering should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is PCA?",
+    "answer": "PCA is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of PCA?",
+    "answer": "Key advantages of PCA include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of PCA?",
+    "answer": "PCA may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use PCA?",
+    "answer": "PCA should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Feature Engineering?",
+    "answer": "Feature Engineering is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Feature Engineering?",
+    "answer": "Key advantages of Feature Engineering include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Feature Engineering?",
+    "answer": "Feature Engineering may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Feature Engineering?",
+    "answer": "Feature Engineering should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Feature Selection?",
+    "answer": "Feature Selection is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Feature Selection?",
+    "answer": "Key advantages of Feature Selection include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Feature Selection?",
+    "answer": "Feature Selection may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Feature Selection?",
+    "answer": "Feature Selection should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Data Cleaning?",
+    "answer": "Data Cleaning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Data Cleaning?",
+    "answer": "Key advantages of Data Cleaning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Data Cleaning?",
+    "answer": "Data Cleaning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Data Cleaning?",
+    "answer": "Data Cleaning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Artificial Intelligence?",
+    "answer": "Artificial Intelligence is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Artificial Intelligence?",
+    "answer": "Key advantages of Artificial Intelligence include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Artificial Intelligence?",
+    "answer": "Artificial Intelligence may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Artificial Intelligence?",
+    "answer": "Artificial Intelligence should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Machine Learning?",
+    "answer": "Machine Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Machine Learning?",
+    "answer": "Key advantages of Machine Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Machine Learning?",
+    "answer": "Machine Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Machine Learning?",
+    "answer": "Machine Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Deep Learning?",
+    "answer": "Deep Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Deep Learning?",
+    "answer": "Key advantages of Deep Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Deep Learning?",
+    "answer": "Deep Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Deep Learning?",
+    "answer": "Deep Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Supervised Learning?",
+    "answer": "Supervised Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Supervised Learning?",
+    "answer": "Key advantages of Supervised Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Supervised Learning?",
+    "answer": "Supervised Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Supervised Learning?",
+    "answer": "Supervised Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Unsupervised Learning?",
+    "answer": "Unsupervised Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Unsupervised Learning?",
+    "answer": "Key advantages of Unsupervised Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Unsupervised Learning?",
+    "answer": "Unsupervised Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Unsupervised Learning?",
+    "answer": "Unsupervised Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Reinforcement Learning?",
+    "answer": "Reinforcement Learning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Reinforcement Learning?",
+    "answer": "Key advantages of Reinforcement Learning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Reinforcement Learning?",
+    "answer": "Reinforcement Learning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Reinforcement Learning?",
+    "answer": "Reinforcement Learning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Linear Regression?",
+    "answer": "Linear Regression is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Linear Regression?",
+    "answer": "Key advantages of Linear Regression include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Linear Regression?",
+    "answer": "Linear Regression may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Linear Regression?",
+    "answer": "Linear Regression should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Logistic Regression?",
+    "answer": "Logistic Regression is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Logistic Regression?",
+    "answer": "Key advantages of Logistic Regression include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Logistic Regression?",
+    "answer": "Logistic Regression may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Logistic Regression?",
+    "answer": "Logistic Regression should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Decision Trees?",
+    "answer": "Decision Trees is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Decision Trees?",
+    "answer": "Key advantages of Decision Trees include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Decision Trees?",
+    "answer": "Decision Trees may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Decision Trees?",
+    "answer": "Decision Trees should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Random Forest?",
+    "answer": "Random Forest is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Random Forest?",
+    "answer": "Key advantages of Random Forest include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Random Forest?",
+    "answer": "Random Forest may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Random Forest?",
+    "answer": "Random Forest should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is XGBoost?",
+    "answer": "XGBoost is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of XGBoost?",
+    "answer": "Key advantages of XGBoost include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of XGBoost?",
+    "answer": "XGBoost may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use XGBoost?",
+    "answer": "XGBoost should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is LightGBM?",
+    "answer": "LightGBM is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of LightGBM?",
+    "answer": "Key advantages of LightGBM include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of LightGBM?",
+    "answer": "LightGBM may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use LightGBM?",
+    "answer": "LightGBM should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is CatBoost?",
+    "answer": "CatBoost is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of CatBoost?",
+    "answer": "Key advantages of CatBoost include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of CatBoost?",
+    "answer": "CatBoost may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use CatBoost?",
+    "answer": "CatBoost should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Support Vector Machine?",
+    "answer": "Support Vector Machine is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Support Vector Machine?",
+    "answer": "Key advantages of Support Vector Machine include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Support Vector Machine?",
+    "answer": "Support Vector Machine may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Support Vector Machine?",
+    "answer": "Support Vector Machine should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is K Nearest Neighbors?",
+    "answer": "K Nearest Neighbors is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of K Nearest Neighbors?",
+    "answer": "Key advantages of K Nearest Neighbors include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of K Nearest Neighbors?",
+    "answer": "K Nearest Neighbors may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use K Nearest Neighbors?",
+    "answer": "K Nearest Neighbors should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Naive Bayes?",
+    "answer": "Naive Bayes is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Naive Bayes?",
+    "answer": "Key advantages of Naive Bayes include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Naive Bayes?",
+    "answer": "Naive Bayes may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Naive Bayes?",
+    "answer": "Naive Bayes should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Clustering?",
+    "answer": "Clustering is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Clustering?",
+    "answer": "Key advantages of Clustering include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Clustering?",
+    "answer": "Clustering may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Clustering?",
+    "answer": "Clustering should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is K Means?",
+    "answer": "K Means is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of K Means?",
+    "answer": "Key advantages of K Means include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of K Means?",
+    "answer": "K Means may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use K Means?",
+    "answer": "K Means should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is DBSCAN?",
+    "answer": "DBSCAN is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of DBSCAN?",
+    "answer": "Key advantages of DBSCAN include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of DBSCAN?",
+    "answer": "DBSCAN may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use DBSCAN?",
+    "answer": "DBSCAN should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Hierarchical Clustering?",
+    "answer": "Hierarchical Clustering is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Hierarchical Clustering?",
+    "answer": "Key advantages of Hierarchical Clustering include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Hierarchical Clustering?",
+    "answer": "Hierarchical Clustering may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Hierarchical Clustering?",
+    "answer": "Hierarchical Clustering should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is PCA?",
+    "answer": "PCA is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of PCA?",
+    "answer": "Key advantages of PCA include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of PCA?",
+    "answer": "PCA may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use PCA?",
+    "answer": "PCA should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Feature Engineering?",
+    "answer": "Feature Engineering is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Feature Engineering?",
+    "answer": "Key advantages of Feature Engineering include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Feature Engineering?",
+    "answer": "Feature Engineering may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Feature Engineering?",
+    "answer": "Feature Engineering should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Feature Selection?",
+    "answer": "Feature Selection is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Feature Selection?",
+    "answer": "Key advantages of Feature Selection include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Feature Selection?",
+    "answer": "Feature Selection may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Feature Selection?",
+    "answer": "Feature Selection should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Data Cleaning?",
+    "answer": "Data Cleaning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Data Cleaning?",
+    "answer": "Key advantages of Data Cleaning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Data Cleaning?",
+    "answer": "Data Cleaning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Data Cleaning?",
+    "answer": "Data Cleaning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What are the advantages of Data Preprocessing?",
+    "answer": "Key advantages of Data Preprocessing include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Data Preprocessing?",
+    "answer": "Data Preprocessing may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Data Preprocessing?",
+    "answer": "Data Preprocessing should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Normalization?",
+    "answer": "Normalization is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Normalization?",
+    "answer": "Key advantages of Normalization include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Normalization?",
+    "answer": "Normalization may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Normalization?",
+    "answer": "Normalization should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Standardization?",
+    "answer": "Standardization is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Standardization?",
+    "answer": "Key advantages of Standardization include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Standardization?",
+    "answer": "Standardization may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Standardization?",
+    "answer": "Standardization should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Cross Validation?",
+    "answer": "Cross Validation is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Cross Validation?",
+    "answer": "Key advantages of Cross Validation include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Cross Validation?",
+    "answer": "Cross Validation may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Cross Validation?",
+    "answer": "Cross Validation should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Overfitting?",
+    "answer": "Overfitting is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Overfitting?",
+    "answer": "Key advantages of Overfitting include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Overfitting?",
+    "answer": "Overfitting may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Overfitting?",
+    "answer": "Overfitting should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Underfitting?",
+    "answer": "Underfitting is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Underfitting?",
+    "answer": "Key advantages of Underfitting include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Underfitting?",
+    "answer": "Underfitting may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Underfitting?",
+    "answer": "Underfitting should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Bias Variance Tradeoff?",
+    "answer": "Bias Variance Tradeoff is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Bias Variance Tradeoff?",
+    "answer": "Key advantages of Bias Variance Tradeoff include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Bias Variance Tradeoff?",
+    "answer": "Bias Variance Tradeoff may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Bias Variance Tradeoff?",
+    "answer": "Bias Variance Tradeoff should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Gradient Descent?",
+    "answer": "Gradient Descent is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Gradient Descent?",
+    "answer": "Key advantages of Gradient Descent include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Gradient Descent?",
+    "answer": "Gradient Descent may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Gradient Descent?",
+    "answer": "Gradient Descent should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Neural Networks?",
+    "answer": "Neural Networks is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Neural Networks?",
+    "answer": "Key advantages of Neural Networks include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Neural Networks?",
+    "answer": "Neural Networks may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Neural Networks?",
+    "answer": "Neural Networks should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is CNN?",
+    "answer": "CNN is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of CNN?",
+    "answer": "Key advantages of CNN include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of CNN?",
+    "answer": "CNN may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use CNN?",
+    "answer": "CNN should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is RNN?",
+    "answer": "RNN is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of RNN?",
+    "answer": "Key advantages of RNN include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of RNN?",
+    "answer": "RNN may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use RNN?",
+    "answer": "RNN should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is LSTM?",
+    "answer": "LSTM is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of LSTM?",
+    "answer": "Key advantages of LSTM include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of LSTM?",
+    "answer": "LSTM may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use LSTM?",
+    "answer": "LSTM should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is GRU?",
+    "answer": "GRU is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of GRU?",
+    "answer": "Key advantages of GRU include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of GRU?",
+    "answer": "GRU may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use GRU?",
+    "answer": "GRU should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Transformers?",
+    "answer": "Transformers is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Transformers?",
+    "answer": "Key advantages of Transformers include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Transformers?",
+    "answer": "Transformers may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Transformers?",
+    "answer": "Transformers should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is BERT?",
+    "answer": "BERT is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of BERT?",
+    "answer": "Key advantages of BERT include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of BERT?",
+    "answer": "BERT may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use BERT?",
+    "answer": "BERT should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is GPT?",
+    "answer": "GPT is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of GPT?",
+    "answer": "Key advantages of GPT include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of GPT?",
+    "answer": "GPT may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use GPT?",
+    "answer": "GPT should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Large Language Models?",
+    "answer": "Large Language Models is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Large Language Models?",
+    "answer": "Key advantages of Large Language Models include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Large Language Models?",
+    "answer": "Large Language Models may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Large Language Models?",
+    "answer": "Large Language Models should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Prompt Engineering?",
+    "answer": "Prompt Engineering is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Prompt Engineering?",
+    "answer": "Key advantages of Prompt Engineering include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Prompt Engineering?",
+    "answer": "Prompt Engineering may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Prompt Engineering?",
+    "answer": "Prompt Engineering should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Fine Tuning?",
+    "answer": "Fine Tuning is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Fine Tuning?",
+    "answer": "Key advantages of Fine Tuning include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Fine Tuning?",
+    "answer": "Fine Tuning may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Fine Tuning?",
+    "answer": "Fine Tuning should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is RAG?",
+    "answer": "RAG is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of RAG?",
+    "answer": "Key advantages of RAG include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of RAG?",
+    "answer": "RAG may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use RAG?",
+    "answer": "RAG should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Embeddings?",
+    "answer": "Embeddings is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Embeddings?",
+    "answer": "Key advantages of Embeddings include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Embeddings?",
+    "answer": "Embeddings may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Embeddings?",
+    "answer": "Embeddings should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Word2Vec?",
+    "answer": "Word2Vec is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Word2Vec?",
+    "answer": "Key advantages of Word2Vec include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Word2Vec?",
+    "answer": "Word2Vec may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Word2Vec?",
+    "answer": "Word2Vec should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is TF IDF?",
+    "answer": "TF IDF is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of TF IDF?",
+    "answer": "Key advantages of TF IDF include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of TF IDF?",
+    "answer": "TF IDF may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use TF IDF?",
+    "answer": "TF IDF should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Tokenization?",
+    "answer": "Tokenization is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Tokenization?",
+    "answer": "Key advantages of Tokenization include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Tokenization?",
+    "answer": "Tokenization may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Tokenization?",
+    "answer": "Tokenization should be used when its assumptions and strengths align with the problem and available data."
+  },
+  {
+    "question": "What is Lemmatization?",
+    "answer": "Lemmatization is an important concept in AI and machine learning used to solve specific problems and improve model performance."
+  },
+  {
+    "question": "What are the advantages of Lemmatization?",
+    "answer": "Key advantages of Lemmatization include improved efficiency, better predictive performance, and scalability for real-world applications."
+  },
+  {
+    "question": "What are the limitations of Lemmatization?",
+    "answer": "Lemmatization may face challenges such as computational cost, data requirements, interpretability, or performance constraints."
+  },
+  {
+    "question": "When should you use Lemmatization?",
+    "answer": "Lemmatization should be used when its assumptions and strengths align with the problem and available data."
+  } ]
